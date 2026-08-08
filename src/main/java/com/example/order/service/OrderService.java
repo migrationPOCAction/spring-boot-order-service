@@ -10,5 +10,9 @@ public class OrderService {
         // Implement logic to save order
         return order;
     }
-    // Other service methods
+
+    public double applyDiscount(Order order, double discount) {
+        // Logic to apply discount on order
+        return order.getQuantity() * (1 - discount);
+    }
 }
