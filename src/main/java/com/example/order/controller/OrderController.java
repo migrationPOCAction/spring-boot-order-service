@@ -16,9 +16,10 @@ public class OrderController {
         this.orderService = orderService;
     }
 
-    @PostMapping
-    public ResponseEntity<Order> createOrder(@Valid @RequestBody Order order) {
-        return ResponseEntity.ok(orderService.createOrder(order));
+    @GetMapping("/{id}")
+    public ResponseEntity<Order> getOrder(@PathVariable Long id) {
+        Order order = orderService.getOrder(id);
+        return ResponseEntity.ok(order);
     }
-    // Other CRUD methods
+    // Other methods...
 }
