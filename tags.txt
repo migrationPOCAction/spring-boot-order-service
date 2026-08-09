@@ -1,0 +1,4 @@
+tag: v1.0.0
+Tag: feature/add-discount
+Tag: bugfix/fix-order-quantity
+Tag: refactor/order-service
